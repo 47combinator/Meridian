@@ -1,0 +1,8 @@
+{
+  "name": "meridian-cloud",
+  "type": "web",
+  "runtime": "node",
+  "buildCommand": "npm install --workspace=server",
+  "startCommand": "node server/cloud.js",
+  "envVars": []
+}
